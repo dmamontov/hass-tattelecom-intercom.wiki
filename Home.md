@@ -9,3 +9,4 @@
 * Для [RTP](https://ru.wikipedia.org/wiki/Real-time_Transport_Protocol) окрыты UDP порты: **10000-20000**
 
 ## Больше информации
+- [Установка](wiki/Установка)
